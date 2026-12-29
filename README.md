@@ -2,7 +2,9 @@
 
 The project in this repository has been finalised during my final MSc thesis in Artificial Intelligence at Utrecht University, in collaboration with [Teoresi](https://www.teoresigroup.com/).
 
-Status: finished thesis code, not maintained.
+It estimates heart rate without contact, from video of a face: the face is detected and stabilised, turned into spatial-temporal maps, and a neural network predicts the heart rate from them.
+
+Status: finished thesis code (2021 to early 2022), not maintained.
 
 ## Stack
 
@@ -21,19 +23,11 @@ Python with TensorFlow 2.5, OpenCV and dlib; PyTorch and Weights & Biases are al
 
 The training data is not included, and `train.py` contains local Windows paths that need editing.
 
-## Download
-
-Clone or download this repository
-
-```bash
-git clone git@github.com:FilippoL/rppg-nn.git
-```
-
 ## Usage
 
 Download the model weights from [here](https://drive.google.com/file/d/1ahb1ULjQ2onkdW_cBcEDCGM_cXW3hzxu/view?usp=sharing).
 
-After having set the right path to the model you should be able to run the real_time_evaluate.py script:
+Set the model path in `real_time_evaluate.py`, then run it (it uses the default camera):
 
 ```bash
 pip install -r requirements.txt
